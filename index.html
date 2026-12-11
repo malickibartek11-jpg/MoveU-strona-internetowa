@@ -16,6 +16,7 @@
 <link rel="preload" href="fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
+<style>.person .more{margin-top:.6rem}.person .more a,.fo-more{color:inherit;font-weight:600;text-underline-offset:3px}.fo-more{color:var(--ink);font-size:.95rem}</style>
 </head>
 <body>
 
@@ -26,15 +27,22 @@
     <a class="logo" href="#top" aria-label="Move U Studio"><img src="img/logo-znak.png" alt=""><span class="wm"><b>Move <span>U</span></b><small>STUDIO</small></span></a>
     <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
     <nav id="menu">
+      <div class="dd">
+        <button type="button" class="dd-b" aria-expanded="false" aria-controls="dd-onas">O nas <span aria-hidden="true">▾</span></button>
+        <div class="dd-m" id="dd-onas">
+          <a href="#zespol">Nasz zespół</a>
+          <a href="nataliauchanska.html">Natalia Uchańska<small>trening kobiet</small></a>
+          <a href="bartekmalicki.html">Bartosz Malicki<small>fizjoterapeuta i trener</small></a>
+        </div>
+      </div>
       <a href="#oferta">Oferta</a>
       <a href="#aplikacja">Aplikacja</a>
       <a href="#cennik">Cennik</a>
+      <a href="przygotowanie.html">Przygotuj się do wizyty</a>
       <a href="#faq">FAQ</a>
-      <a href="#zespol">O nas</a>
       <a href="#kontakt">Kontakt</a>
-      <a class="nav-prep" href="przygotowanie.html">Przygotuj się do wizyty</a>
     </nav>
-    <a class="client" href="przygotowanie.html"><span>Przygotuj się do wizyty</span><i class="cl-s">Przygotuj się</i> →</a>
+    <a class="client" href="#kontakt">Umów wizytę →</a>
   </div>
 </header>
 
@@ -45,25 +53,34 @@
       <a class="fh-g" href="#opinie"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.9 6.1C12.5 13.6 17.8 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.7 6c4.5-4.2 6.9-10.3 6.9-17.7z"/><path fill="#FBBC05" d="M10.6 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.1C1 16.6 0 20.2 0 24s1 7.4 2.7 10.7l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.7-6c-2.1 1.4-4.9 2.3-8.2 2.3-6.2 0-11.5-4.1-13.4-9.9l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg><span class="st">★★★★★</span><span>Opinie z Google</span></a>
       <h1>Twoja fizjoterapia i&nbsp;trening personalny <b>w&nbsp;Opolu</b></h1>
       <p class="fh-lead">Sprawne ciało na co dzień.</p>
-      <div class="fh-cta"><a class="fh-btn" href="#kontakt">Umów wizytę <span aria-hidden="true">→</span></a><a class="fh-btn2" href="#oferta">Oferta</a></div>
     </div>
   </section>
 
-  <section class="reviews" id="opinie" aria-label="Opinie z Google">
+  <section class="foferta lite" id="oferta">
+    <div class="fo-in">
+      <span class="fo-lab">Oferta</span>
+      <h2>W czym możemy <b>Ci pomóc?</b></h2>
+      <div class="fo-tabs" role="group" aria-label="Usługi"><button type="button" class="fo-tab" data-k="fz" aria-pressed="true">Fizjoterapia<i></i></button><button type="button" class="fo-tab" data-k="ci" aria-pressed="false">Ciąża i po porodzie<i></i></button><button type="button" class="fo-tab" data-k="ms" aria-pressed="false">Masaż<i></i></button><button type="button" class="fo-tab" data-k="tp" aria-pressed="false">Trening personalny<i></i></button></div>
+      <div class="fo-body"><div class="fo-media"><img class="fo-img" data-k="tp" src="img/oferta-trening.jpg" loading="lazy" alt=""><img class="fo-img" data-k="ci" src="img/oferta-ciaza.jpg" loading="lazy" alt=""><img class="fo-img on" data-k="fz" src="img/oferta-fizjoterapia.jpg" alt=""><img class="fo-img" data-k="ms" src="img/oferta-masaz.jpg" loading="lazy" alt=""></div><div class="fo-pans"><div class="fo-p on" data-k="fz"><span class="fo-cat">Gabinet</span><h3><b>Fizjoterapia</b></h3><p>Jeśli chcesz wrócić do sprawności i poruszać się bez bólu. Dostaniesz pomoc dopasowaną specjalnie do Ciebie i Twojego problemu. Krok po kroku Twoje ciało będzie zdrowsze i sprawniejsze. Prowadzimy rehabilitację po urazach i operacjach ortopedycznych oraz terapię bólu kręgosłupa, kolan i barków.</p><a class="fo-more" href="bartekmalicki.html">Więcej o fizjoterapii →</a><div class="fo-foot"><a class="fh-btn" href="#kontakt">Umów wizytę <span aria-hidden="true">→</span></a></div></div><div class="fo-p" data-k="ci"><span class="fo-cat">Trening</span><h3>Trening w ciąży <b>i po porodzie</b></h3><p>Bezpieczny ruch w ciąży i spokojny powrót do formy po porodzie. Ćwiczenia dobieramy do etapu, na którym jesteś, i do tego, jak się czujesz.</p><a class="fo-more" href="nataliauchanska.html">Więcej o treningu z Natalią →</a><div class="fo-foot"><a class="fh-btn" href="#kontakt">Umów wizytę <span aria-hidden="true">→</span></a></div></div><div class="fo-p" data-k="ms"><span class="fo-cat">Gabinet</span><h3><b>Masaż</b></h3><p>Spięte, zmęczone mięśnie po pracy albo treningu? Masaż rozluźni ciało, zmniejszy napięcie i pomoże Ci szybciej się zregenerować.</p><div class="fo-foot"><a class="fh-btn" href="#kontakt">Umów wizytę <span aria-hidden="true">→</span></a></div></div><div class="fo-p" data-k="tp"><span class="fo-cat">Trening 1:1 lub w parze</span><h3>Trening <b>personalny</b></h3><p>Trenujesz sam z trenerem albo we dwoje, na przykład z partnerem lub znajomym. Skupiamy się na Twoim celu: sylwetce, sile, kondycji albo po prostu regularnym ruchu. Trenujesz w kameralnym studiu w Opolu, bez tłumu jak na siłowni.</p><div class="fo-foot"><a class="fh-btn" href="#kontakt">Umów wizytę <span aria-hidden="true">→</span></a></div></div></div></div>
+    </div>
+  </section>
+
+  <section class="s" id="zespol">
+    <div class="wrap">
+      <div class="head"><h2 class="onas-h"><b>O nas</b></h2><p class="sub">Jesteśmy we dwoje. Natalia prowadzi treningi personalne dla kobiet, a Bartosz zajmuje się fizjoterapią i przygotowaniem motorycznym.</p></div>
+      <div class="team">
+        <div class="person"><div class="ph pphoto" data-initial="N"><img src="img/natalia.jpg" loading="lazy" alt="Natalia Uchańska" style="object-position:50% 20%"></div><p class="label">Trening kobiet</p><h3>Natalia Uchańska</h3><p>Trenerka personalna. Pracuje wyłącznie z kobietami, specjalizuje się w treningu: kształtującym sylwetkę, w ciąży, po porodzie, z bólem oraz przeciążeniami.</p><a href="nataliauchanska.html">Więcej o treningu z Natalią →</a></div>
+        <div class="person"><div class="ph pphoto" data-initial="B"><img src="img/bartosz.jpg" loading="lazy" alt="Bartosz Malicki"></div><p class="label">Fizjoterapia · trening</p><h3>Bartosz Malicki</h3><p>Fizjoterapeuta i trener personalny w Opolu. Pomaga pozbyć się bólu pleców, kolan czy barków, wrócić do sprawności po urazie lub operacji i ruszać się bez obaw na co dzień. Doświadczenie w sporcie: przygotowanie motoryczne zawodników młodzieżowej kadry narodowej siatkówki i Akademii Unii Opole.</p><p class="more"><a href="bartekmalicki.html">Więcej o fizjoterapii →</a></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews photo" id="opinie" aria-label="Opinie z Google">
+    <img class="rv-bg" src="img/oferta-trening.jpg" alt="" loading="lazy">
     <div class="wrap">
       <div class="rhead"><a class="rbadge" href="https://www.google.com/maps/search/?api=1&query=MoveU+Studio+Opole" target="_blank" rel="noopener"><svg class="g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.9 6.1C12.5 13.6 17.8 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.7 6c4.5-4.2 6.9-10.3 6.9-17.7z"/><path fill="#FBBC05" d="M10.6 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.1C1 16.6 0 20.2 0 24s1 7.4 2.7 10.7l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.7-6c-2.1 1.4-4.9 2.3-8.2 2.3-6.2 0-11.5-4.1-13.4-9.9l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg><span class="st">★★★★★</span> Opinie z Google</a><h2>Co mówią <b>nasi klienci</b></h2></div>
       <div class="slider v1" data-auto="5500"><button class="zone zl" type="button" aria-label="Poprzednia opinia"><span>‹</span></button><button class="zone zr" type="button" aria-label="Następna opinia"><span>›</span></button><div class="track"><div class="slide"><blockquote>„Rewelacja! Opieka od początku do końca, spersonalizowany plan dopasowany idealnie do moich możliwości i potrzeb! Z czystym sumieniem polecam to miejsce. Natalia i Bartek na pewno zadbają o zdrowie 💪”</blockquote><div class="who"><span class="av">T</span><span><b>Tomasz Wydra</b><small>3 tygodnie temu · Google</small></span></div></div><div class="slide"><blockquote>„Nowe ulubione miejsce na mapie Opola. 💪❤️ Studio prowadzone przez dwie osoby z ogromnym doświadczeniem i wiedzą. Indywidualne podejście, profesjonalna opieka i komfortowa atmosfera. Serdecznie polecam każdemu niezależnie od tego ukierunkowania.”</blockquote><div class="who"><span class="av">N</span><span><b>Natalia Kołodziej</b><small>4 miesiące temu · Google</small></span></div></div><div class="slide"><blockquote>„Z pełnym przekonaniem polecam MoveU Studio. To miejsce, w którym profesjonalizm idzie w parze z indywidualnym podejściem. Zarówno treningi, jak i fizjoterapia prowadzone są na bardzo wysokim poziomie, z dbałością o bezpieczeństwo, prawidłową technikę oraz realne efekty.”</blockquote><div class="who"><span class="av">P</span><span><b>Piotr</b><small>4 miesiące temu · Google</small></span></div></div><div class="slide"><blockquote>„Serdecznie polecam, bardzo dobrzy trenerzy znający się na swojej robocie.”</blockquote><div class="who"><span class="av">R</span><span><b>Rafał O.</b><small>4 miesiące temu · Google</small></span></div></div><div class="slide"><blockquote>„Polecam to Studio wszystkim, którzy chcą poprawić sylwetkę, kondycję i sprawność fizyczną. Bez tłoku, indywidualnie Bartek z zaangażowaniem poprowadzi trening i zajęcia fizjo. U mnie po kilku zajęciach jest duża poprawa w sprawności ruchowej 💪😁”</blockquote><div class="who"><span class="av">W</span><span><b>waldekgru5</b><small>miesiąc temu · Google</small></span></div></div></div></div>
       <div class="dots"></div>
-    </div>
-  </section>
-
-  <section class="foferta" id="oferta">
-    <img class="fo-img on" data-k="tp" src="img/oferta-trening.jpg" alt=""><img class="fo-img" data-k="ci" src="img/oferta-ciaza.jpg" loading="lazy" alt=""><img class="fo-img" data-k="fz" src="img/oferta-fizjoterapia.jpg" loading="lazy" alt=""><img class="fo-img" data-k="ms" src="img/oferta-masaz.jpg" loading="lazy" alt="">
-    <div class="fo-in">
-      <span class="fo-lab">Oferta</span>
-      <h2>W czym możemy <b>Ci pomóc?</b></h2>
-      <div class="fo-tabs" role="group" aria-label="Usługi"><button type="button" class="fo-tab" data-k="tp" aria-pressed="true">Trening personalny<i></i></button><button type="button" class="fo-tab" data-k="ci" aria-pressed="false">Ciąża i po porodzie<i></i></button><button type="button" class="fo-tab" data-k="fz" aria-pressed="false">Fizjoterapia<i></i></button><button type="button" class="fo-tab" data-k="ms" aria-pressed="false">Masaż<i></i></button></div>
-      <div class="fo-pans"><div class="fo-p on" data-k="tp"><span class="fo-cat">Trening 1:1 lub w parze</span><h3>Trening <b>personalny</b></h3><p>Trenujesz sam z trenerem albo we dwoje, na przykład z partnerem lub znajomym. Skupiamy się na Twoim celu: sylwetce, sile, kondycji albo po prostu regularnym ruchu. Trenujesz w kameralnym studiu w Opolu, bez tłumu jak na siłowni.</p><div class="fo-foot"><span class="fo-pr">150 zł <small>· 60 min</small><em>200 zł w parze</em></span><a class="fh-btn" href="#kontakt">Umów wizytę <span aria-hidden="true">→</span></a></div></div><div class="fo-p" data-k="ci"><span class="fo-cat">Trening</span><h3>Trening w ciąży <b>i po porodzie</b></h3><p>Bezpieczny ruch w ciąży i spokojny powrót do formy po porodzie. Ćwiczenia dobieramy do etapu, na którym jesteś, i do tego, jak się czujesz.</p><div class="fo-foot"><span class="fo-pr">150 zł <small>· 60 min</small></span><a class="fh-btn" href="#kontakt">Umów wizytę <span aria-hidden="true">→</span></a></div></div><div class="fo-p" data-k="fz"><span class="fo-cat">Gabinet</span><h3><b>Fizjoterapia</b></h3><p>Jeśli chcesz wrócić do sprawności i poruszać się bez bólu. Dostaniesz pomoc dopasowaną specjalnie do Ciebie i Twojego problemu. Krok po kroku Twoje ciało będzie zdrowsze i sprawniejsze. Prowadzimy rehabilitację po urazach i operacjach ortopedycznych oraz terapię bólu kręgosłupa, kolan i barków.</p><div class="fo-foot"><span class="fo-pr">180 zł <small>· 60 min</small></span><a class="fh-btn" href="#kontakt">Umów wizytę <span aria-hidden="true">→</span></a></div></div><div class="fo-p" data-k="ms"><span class="fo-cat">Gabinet</span><h3><b>Masaż</b></h3><p>Spięte, zmęczone mięśnie po pracy albo treningu? Masaż rozluźni ciało, zmniejszy napięcie i pomoże Ci szybciej się zregenerować.</p><div class="fo-foot"><span class="fo-pr">180 zł <small>· 60 min</small></span><a class="fh-btn" href="#kontakt">Umów wizytę <span aria-hidden="true">→</span></a></div></div></div>
     </div>
   </section>
 
@@ -90,7 +107,7 @@
     </div>
   </section>
 
-  <section class="s tint" id="cennik">
+  <section class="s" id="cennik">
     <div class="wrap">
       <div class="head"><p class="label">Cennik</p><h2>Ceny <b>usług</b></h2><p class="sub">Ceny fizjoterapii, masażu i treningu personalnego w Move U Studio w Opolu.</p></div>
       <div class="cards2">
@@ -104,17 +121,8 @@
     </div>
   </section>
 
-  <section class="s" id="zespol">
-    <div class="wrap">
-      <div class="head"><h2 class="onas-h"><b>O nas</b></h2><p class="sub">Jesteśmy we dwoje. Natalia prowadzi treningi personalne dla kobiet, a Bartosz zajmuje się fizjoterapią i przygotowaniem motorycznym.</p></div>
-      <div class="team">
-        <div class="person"><div class="ph pphoto" data-initial="N"><img src="img/natalia.jpg" loading="lazy" alt="Natalia Uchańska" style="object-position:50% 20%"></div><p class="label">Trening kobiet</p><h3>Natalia Uchańska</h3><p>Trenerka personalna. Pracuje wyłącznie z kobietami, specjalizuje się w treningu: kształtującym sylwetkę, w ciąży, po porodzie, z bólem oraz przeciążeniami.</p></div>
-        <div class="person"><div class="ph pphoto" data-initial="B"><img src="img/bartosz.jpg" loading="lazy" alt="Bartosz Malicki"></div><p class="label">Fizjoterapia · trening</p><h3>Bartosz Malicki</h3><p>Fizjoterapeuta i trener personalny w Opolu. Pomaga pozbyć się bólu pleców, kolan czy barków, wrócić do sprawności po urazie lub operacji i ruszać się bez obaw na co dzień. Doświadczenie w sporcie: przygotowanie motoryczne zawodników młodzieżowej kadry narodowej siatkówki i Akademii Unii Opole.</p></div>
-      </div>
-    </div>
-  </section>
 
-  <section class="s tint" id="kontakt">
+  <section class="s" id="kontakt">
     <div class="wrap">
       <div class="head"><p class="label">Kontakt</p><h2>Masz pytanie? <b>Zadzwoń</b></h2><p class="sub">Jeśli nie odbieramy, pracujemy z klientem. Oddzwonimy po wizycie.</p></div>
       <div class="kgrid">
@@ -163,7 +171,7 @@
     <div class="wrap">
       <div class="head"><p class="label">FAQ</p><h2>Najczęściej zadawane <b>pytania</b></h2></div>
       <button type="button" class="fq-tog" aria-expanded="false" aria-controls="fq-wrap"><span>Pokaż pytania</span><i aria-hidden="true"></i></button>
-      <div class="fq-wrap" id="fq-wrap"><div class="fq-list"><details class="fq"><summary><span>Czy najpierw muszę iść do lekarza?</span><i aria-hidden="true"></i></summary><p>Nie. Jeśli nie jesteś po wypadku ani poważnym urazie, możesz od razu umówić się do fizjoterapeuty. Na wizycie przeprowadzimy dokładny wywiad i badanie, a jeśli okaże się, że potrzebujesz dodatkowych badań albo konsultacji lekarskiej, powiemy Ci o tym i pomożemy znaleźć odpowiedniego specjalistę.</p></details><details class="fq"><summary><span>Czy potrzebuję skierowania?</span><i aria-hidden="true"></i></summary><p>Nie. Wizyty są prywatne, więc skierowanie nie jest potrzebne.</p></details><details class="fq"><summary><span>Czy przed wizytą trzeba zrobić badania obrazowe?</span><i aria-hidden="true"></i></summary><p>Nie. Najpierw przeprowadzamy wywiad i badanie. Jeśli uznamy, że potrzebne jest np. USG albo rezonans, powiemy Ci, jakie badanie zrobić i gdzie.</p></details><details class="fq"><summary><span>Czy muszę mieć wyniki badań?</span><i aria-hidden="true"></i></summary><p>Nie musisz. Jeśli jednak je masz – opisy RTG, USG, rezonansu albo dokumentację z operacji – zabierz je ze sobą. Pomogą nam szybciej zrozumieć Twój problem.</p></details><details class="fq"><summary><span>Kiedy przyjść po urazie lub operacji?</span><i aria-hidden="true"></i></summary><p>Po urazie najlepiej w ciągu kilku dni. Jeśli operacja jest dopiero zaplanowana, warto przyjść wcześniej, żeby przygotować się do zabiegu i powrotu do sprawności. Po operacji zgłoś się jak najszybciej po wyjściu ze szpitala, zgodnie z zaleceniami lekarza prowadzącego.</p></details><details class="fq"><summary><span>Czy prowadzicie rehabilitację po operacji?</span><i aria-hidden="true"></i></summary><p>Tak. Prowadzimy rehabilitację po operacjach ortopedycznych, m.in. kolana, barku i kręgosłupa – od pierwszych tygodni po zabiegu aż po powrót do codziennej aktywności i sportu.</p></details><details class="fq"><summary><span>Czy jest parking?</span><i aria-hidden="true"></i></summary><p>Tak. Przy studiu jest bezpłatny parking – wjazd przez otwarty szlaban od frontu budynku. Wejście znajdziesz za budynkiem, na parterze, bez schodów.</p></details><details class="fq"><summary><span>Jak mogę zapłacić?</span><i aria-hidden="true"></i></summary><p>Gotówką, kartą, BLIK-iem albo przelewem.</p></details><details class="fq"><summary><span>Czy wystawiacie faktury?</span><i aria-hidden="true"></i></summary><p>Tak. Daj nam znać przed wizytą albo w jej trakcie, a wystawimy fakturę.</p></details><details class="fq"><summary><span>Jak odwołać wizytę?</span><i aria-hidden="true"></i></summary><p>Zadzwoń albo napisz SMS co najmniej 24 godziny przed wizytą. Wizyta odwołana później lub nieodwołana jest płatna w 100%. Szczegóły w <a href="#regulamin">regulaminie</a>.</p></details></div>
+      <div class="fq-wrap" id="fq-wrap"><div class="fq-list"><details class="fq"><summary><span>Czym różni się fizjoterapeuta od trenera personalnego?</span><i aria-hidden="true"></i></summary><p>Fizjoterapeuta szuka przyczyny bólu i go leczy: bada, prowadzi terapię i rehabilitację po urazach oraz operacjach. Trener personalny planuje i prowadzi trening, który buduje siłę, kondycję i sylwetkę. U nas masz jedno i drugie w jednym miejscu – Bartosz jest fizjoterapeutą i trenerem, a Natalia trenerką personalną pracującą z kobietami, także w ciąży i po porodzie.</p></details><details class="fq"><summary><span>Jak wygląda pierwsza wizyta?</span><i aria-hidden="true"></i></summary><p>Zaczynamy od rozmowy o Twoim celu, zdrowiu i ograniczeniach. Na fizjoterapii przechodzimy do badania i od razu do terapii, a na treningu – do pierwszego treningu dopasowanego do Twojego poziomu. Co zabrać i jak się przygotować, znajdziesz w zakładce <a href="przygotowanie.html">Przygotuj się do wizyty</a>.</p></details><details class="fq"><summary><span>Czy najpierw muszę iść do lekarza?</span><i aria-hidden="true"></i></summary><p>Nie. Jeśli nie jesteś po wypadku ani poważnym urazie, możesz od razu umówić się do fizjoterapeuty. Na wizycie przeprowadzimy dokładny wywiad i badanie, a jeśli okaże się, że potrzebujesz dodatkowych badań albo konsultacji lekarskiej, powiemy Ci o tym i pomożemy znaleźć odpowiedniego specjalistę.</p></details><details class="fq"><summary><span>Czy potrzebuję skierowania albo wyników badań?</span><i aria-hidden="true"></i></summary><p>Nie. Wizyty są prywatne, więc skierowanie nie jest potrzebne. Badań też nie musisz robić wcześniej – jeśli będą potrzebne, powiemy Ci jakie. Jeśli masz wyniki (opisy RTG, USG, rezonansu) albo dokumentację z operacji, zabierz je ze sobą.</p></details><details class="fq"><summary><span>Z jakimi problemami można przyjść do fizjoterapeuty?</span><i aria-hidden="true"></i></summary><p>Najczęściej przychodzą do nas osoby z bólem kręgosłupa i karku oraz z bólem kolana, barku czy biodra. Jeśli nie wiesz, czy Twój problem to sprawa dla fizjoterapeuty, zadzwoń – podpowiemy.</p></details><details class="fq"><summary><span>Ile wizyt będę potrzebować?</span><i aria-hidden="true"></i></summary><p>To zależy od problemu. Często pierwszą poprawę widać już po 2–3 wizytach. Dokładny plan ustalamy po badaniu na pierwszej wizycie.</p></details><details class="fq"><summary><span>Czy prowadzicie rehabilitację po operacji?</span><i aria-hidden="true"></i></summary><p>Tak. Prowadzimy rehabilitację po operacjach ortopedycznych, m.in. kolana, barku i kręgosłupa – od pierwszych tygodni po zabiegu aż po powrót do codziennej aktywności i sportu.</p></details><details class="fq"><summary><span>Kiedy przyjść po urazie lub operacji?</span><i aria-hidden="true"></i></summary><p>Po urazie najlepiej w ciągu kilku dni. Jeśli operacja jest dopiero zaplanowana, warto przyjść wcześniej, żeby przygotować się do zabiegu i powrotu do sprawności. Po operacji zgłoś się jak najszybciej po wyjściu ze szpitala, zgodnie z zaleceniami lekarza prowadzącego.</p></details><details class="fq"><summary><span>Nie mam kondycji i dopiero zaczynam. Czy trening personalny jest dla mnie?</span><i aria-hidden="true"></i></summary><p>Tak. Większość naszych klientów zaczynała od zera. Ćwiczenia i obciążenie dobieramy do Twojego poziomu, a tempo zwiększamy stopniowo.</p></details><details class="fq"><summary><span>Mam ból albo kontuzję. Czy mogę trenować?</span><i aria-hidden="true"></i></summary><p>Tak. Dopasujemy trening do Twoich potrzeb i pomożemy Ci uporać się z kontuzją. Fizjoterapia i trening są u nas w jednym miejscu, więc terapia i ćwiczenia idą w parze.</p></details><details class="fq"><summary><span>Czy jest parking?</span><i aria-hidden="true"></i></summary><p>Tak. Przy studiu jest bezpłatny parking – wjazd przez otwarty szlaban od frontu budynku. Wejście znajdziesz za budynkiem, na parterze, bez schodów.</p></details><details class="fq"><summary><span>Jak mogę zapłacić?</span><i aria-hidden="true"></i></summary><p>Gotówką, kartą, BLIK-iem albo przelewem.</p></details><details class="fq"><summary><span>Czy wystawiacie faktury?</span><i aria-hidden="true"></i></summary><p>Tak. Daj nam znać przed wizytą albo w jej trakcie, a wystawimy fakturę.</p></details><details class="fq"><summary><span>Jak odwołać wizytę?</span><i aria-hidden="true"></i></summary><p>Zadzwoń albo napisz SMS co najmniej 24 godziny przed wizytą. Wizyta odwołana później lub nieodwołana jest płatna w 100%. Szczegóły w <a href="#regulamin">regulaminie</a>.</p></details></div>
       <p class="fq-more">Nie ma tu Twojego pytania? Zadzwoń: Natalia <a href="tel:+48722228438">722 228 438</a> · Bartosz <a href="tel:+48502545897">502 545 897</a></p></div>
     </div>
   </section>
@@ -201,7 +209,7 @@
     <p class="pol-d">Obowiązuje od 3 grudnia 2026 r.</p>
     <h3>Regulamin obiektu</h3>
     <ol class="reg">
-      <li>Regulamin dotyczy usług w Move U Studio, ul. Lipowa 22, 45-234 Opole. Usługi świadczą: Bartosz Malicki (Fizjoterapia Bartosz Malicki, NIP 9910556727) – fizjoterapia, masaż i treningi prowadzone przez Bartosza, oraz Natalia Uchańska (N.Active) – treningi prowadzone przez Natalię.</li>
+      <li>Regulamin dotyczy usług w Move U Studio, ul. Lipowa 22, 45-234 Opole. Usługi świadczą: Bartosz Malicki (Fizjoterapia Bartosz Malicki, NIP 9910556727) – fizjoterapia, masaż i treningi prowadzone przez Bartosza, oraz Natalia Uchańska (N. Active Natalia Uchańska, NIP 9910555662) – treningi prowadzone przez Natalię.</li>
       <li>Umówienie wizyty oznacza zapoznanie się z regulaminem i jego akceptację.</li>
       <li>Wizyty umawiasz telefonicznie lub SMS-em bezpośrednio u osoby, z którą chcesz się spotkać: Natalia – 722 228 438, Bartosz – 502 545 897.</li>
       <li>Przed pierwszą wizytą zapoznaj się z informacjami w zakładce „Przygotuj się do wizyty”.</li>
@@ -349,6 +357,7 @@
         save(o)});
       if(!st)box.hidden=false}
     [].slice.call(document.querySelectorAll('a[href="#zgody"]')).forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();open(true)})});
+    if(location.hash==='#zgody')setTimeout(function(){open(true)},0);
     return {get:get,set:function(k,v){var o={};KEYS.forEach(function(x){o[x]=get(x)});o[k]=v;save(o)},on:function(f){subs.push(f)}}})();
   // mapa: ładuje się od razu, jeśli jest zgoda; inaczej przycisk (kliknięcie = zgoda na mapy)
   (function(){var b=document.getElementById('mapload');if(!b)return;var box=b.closest('.mapbox');
@@ -378,6 +387,11 @@
     d.addEventListener('click',function(e){if(e.target===d)d.close()});
     if(location.hash==='#polityka')open()})();
 
+  // menu: rozwijane "O nas"
+  (function(){var d=document.querySelector('.dd');if(!d)return;var b=d.querySelector('.dd-b');
+    b.onclick=function(e){e.stopPropagation();var o=d.classList.toggle('open');b.setAttribute('aria-expanded',o)};
+    document.addEventListener('click',function(e){if(!d.contains(e.target)){d.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'){d.classList.remove('open');b.setAttribute('aria-expanded','false')}})})();
   // menu
   var bg=document.getElementById('burger'),m=document.getElementById('menu');
   bg.onclick=function(){var o=m.classList.toggle('open');bg.setAttribute('aria-expanded',o)};
